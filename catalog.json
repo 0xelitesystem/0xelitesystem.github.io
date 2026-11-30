@@ -25,11 +25,6 @@
     "d": "Plain-English, FTC-compliant disclosure language for video, blog, social, podcast, and email. Copy what you need."
   },
   {
-    "s": "agent-spend-retrospective",
-    "t": "ref",
-    "d": "Retrospective token and cost forensics for AI agent sessions, with runaway-loop detection. No proxy, no setup, it reads the transcript you already have."
-  },
-  {
     "s": "agent-diff-reviewer",
     "t": "tool",
     "d": "Paste a unified diff (from Claude Code, Cursor, Aider, or git diff), get a structured review with scary-changes detection."
@@ -43,11 +38,6 @@
     "s": "agent-instructions-file-builder",
     "t": "tool",
     "d": "Interactive builder for the per-project markdown file every coding agent should read first. Outputs CLAUDE.md (Claude Code) or AGENTS.md (general convention)."
-  },
-  {
-    "s": "agent-transcript-redactor",
-    "t": "ref",
-    "d": "Scan and redact leaked secrets sitting in your AI agent session transcripts. Your agent ran `cat .env` once, and that key is in ~/.claude/projects forever."
   },
   {
     "s": "agent-sandbox-linter",
@@ -70,14 +60,19 @@
     "d": "Curated, working Claude Skills you can drop into any project. Each skill is in its own folder with SKILL.md plus any reference files."
   },
   {
+    "s": "agent-spend-retrospective",
+    "t": "ref",
+    "d": "Retrospective token and cost estimates for AI agent sessions, with runaway-loop detection. No proxy, no setup, it reads the transcript you already have."
+  },
+  {
     "s": "agent-trace-flamegraph",
     "t": "tool",
     "d": "Visualize agent tool-call traces as a flame graph. Drop in JSON from an Anthropic or OpenAI trace and see what your agent actually did."
   },
   {
-    "s": "coding-agent-work-patterns",
+    "s": "agent-transcript-redactor",
     "t": "ref",
-    "d": "Patterns for working with coding agents productively. How to scope work, validate output, recover from stuck agents, and know when to take over."
+    "d": "Scan and redact leaked secrets sitting in your AI agent session transcripts. Your agent ran `cat .env` once, and that key is in ~/.claude/projects forever."
   },
   {
     "s": "ai-agent-guardrails-reference",
@@ -128,6 +123,11 @@
     "s": "ai-product-disclaimers",
     "t": "ref",
     "d": "Copy-paste disclaimers for AI-powered features. For developers shipping AI products who need accurate, non-overclaiming language to put on their pages."
+  },
+  {
+    "s": "allocation-drift-rebalancer",
+    "t": "tool",
+    "d": "Set target allocations across buckets, enter what you currently hold in each, and get the exact dollar amount to buy or trim in every bucket to return to target."
   },
   {
     "s": "amazon-product-url-cleaner",
@@ -195,6 +195,11 @@
     "d": "Five chapters on backups that actually restore, covering why untested backups fail, the 3-2-1 rule, RTO and RPO targets, testing restores, and what to back up, on what schedule, and for how long."
   },
   {
+    "s": "base-2-to-36-converter",
+    "t": "tool",
+    "d": "Convert an integer between binary, octal, decimal, hexadecimal, and any base from 2 to 36, in your browser. No server, no tracking, no third-party scripts."
+  },
+  {
     "s": "base64-url-encoder-decoder",
     "t": "tool",
     "d": "Encodes and decodes text two ways: Base64, in the standard or URL-safe alphabet, and percent-encoding for URLs."
@@ -203,16 +208,6 @@
     "s": "bcrypt-hash-anatomy-lab",
     "t": "tool",
     "d": "An educational, fully client-side bcrypt playground. Generate and verify bcrypt hashes, inspect the anatomy of a hash string, and learn why bcrypt is the right tool for password storage. Everything runs in your browser with no external dependencies."
-  },
-  {
-    "s": "css-box-model-explorer",
-    "t": "tool",
-    "d": "An interactive CSS box model. Adjust content size, padding, border, and margin per side, toggle box-sizing, and see a live nested diagram with computed total dimensions plus copyable CSS. Everything runs in your browser with no external dependenci..."
-  },
-  {
-    "s": "layered-box-shadow-builder",
-    "t": "tool",
-    "d": "Visual CSS box-shadow builder with live preview, stacked layers, inset support, and copy-ready output."
   },
   {
     "s": "brand-mention-playbook",
@@ -228,6 +223,21 @@
     "s": "breakeven-runway-calculator",
     "t": "tool",
     "d": "Bootstrap-first runway calculator. Cash on hand, monthly burn, MRR growth, and churn."
+  },
+  {
+    "s": "broken-llm-json-diagnoser",
+    "t": "tool",
+    "d": "Paste the broken JSON an LLM just handed you, get valid JSON back, plus a named diagnosis for every repair and the prompt change that prevents it next time."
+  },
+  {
+    "s": "browser-fake-test-data",
+    "t": "tool",
+    "d": "Generate fake test data in your browser. No server, no tracking, no third-party scripts."
+  },
+  {
+    "s": "browser-line-diff",
+    "t": "tool",
+    "d": "Compare two blocks of text and see a line-level diff in your browser. No server, no tracking, no third-party scripts."
   },
   {
     "s": "byok-api-key-setup-reference",
@@ -280,11 +290,6 @@
     "d": "Reconstruct every irreversible action an AI agent took in a session, from the transcript you already have. Forensics for unattended agents."
   },
   {
-    "s": "naming-case-converter",
-    "t": "tool",
-    "d": "Convert text between camelCase, snake_case, kebab-case, CONSTANT_CASE, and more."
-  },
-  {
     "s": "cash-flow-vs-profit-reference",
     "t": "ref",
     "d": "A plain-language reference on the gap between profit and cash, in five chapters: why profitable businesses run out, receivable and payable timing, a monthly cash view, and sizing a cash buffer."
@@ -305,14 +310,29 @@
     "d": "A Unix file-permission calculator. Toggle read, write, and execute for owner, group, and other in a 3x3 grid, and watch the octal value (like 755) and the symbolic string (like rwxr-xr-x) stay in sync. Every representation is editable and drives t..."
   },
   {
+    "s": "chunking-strategy-compare",
+    "t": "tool",
+    "d": "See how four different chunking strategies split your text. Side by side."
+  },
+  {
     "s": "ci-cd-basics-reference",
     "t": "ref",
     "d": "A plain-language reference on continuous integration and continuous delivery/deployment: the practice of automatically building, testing, and shipping code so that changes reach production safely and often. It covers what CI, CD (delivery), and CD..."
   },
   {
-    "s": "ipv4-cidr-breakdown",
+    "s": "cli-http-request-builder",
     "t": "tool",
-    "d": "Enter an IPv4 address with a CIDR prefix (for example `192.168.1.0/24`) and get the full breakdown: network address, broadcast address, netmask, wildcard mask, first and last usable host, total and usable host counts, and a binary view of the addr..."
+    "d": "Fill in a form and get a properly quoted `curl` command in real time. Method, URL, query params, headers, body and auth, plus the common toggles. It only builds the string, it never sends your request. No server, no tracking, no external dependenc..."
+  },
+  {
+    "s": "cli-request-to-fetch-code",
+    "t": "tool",
+    "d": "Paste a curl command and get JavaScript fetch and Python requests code, generated entirely in your browser."
+  },
+  {
+    "s": "coding-agent-work-patterns",
+    "t": "ref",
+    "d": "Patterns for working with coding agents productively. How to scope work, validate output, recover from stuck agents, and know when to take over."
   },
   {
     "s": "color-vision-deficiency-preview",
@@ -320,24 +340,9 @@
     "d": "Preview how an image or a set of colors reads under common color-vision deficiencies, all in your browser. No server, no tracking, no third-party scripts."
   },
   {
-    "s": "wcag-contrast-ratio-check",
+    "s": "containerfile-practice-checker",
     "t": "tool",
-    "d": "A single-file browser tool that takes a text color and a background color and reports the contrast ratio between them, checked against the WCAG 2.1 thresholds for normal and large text at AA and AAA, with a live preview of the two colors together."
-  },
-  {
-    "s": "hex-rgb-hsl-hsv-converter",
-    "t": "tool",
-    "d": "Convert a color between HEX, RGB, HSL, and HSV with a live swatch. No server, no tracking, no third-party scripts."
-  },
-  {
-    "s": "image-dominant-palette",
-    "t": "tool",
-    "d": "Extract a dominant color palette from any image, right in your browser. No server, no tracking, no third-party scripts."
-  },
-  {
-    "s": "monthly-compounding-growth-chart",
-    "t": "tool",
-    "d": "Shows how a starting amount and monthly contributions grow over time with monthly compounding. It returns the ending balance, the total you put in, and the growth on top, and plots the balance year by year with contributions and growth shaded separately."
+    "d": "Paste a Dockerfile and get a list of best-practice warnings, each with a severity and a suggested fix. It is a static heuristic linter that reads your file line by line in the browser. No server, no tracking, no external dependencies."
   },
   {
     "s": "content-disposition-filename-encoder",
@@ -350,11 +355,6 @@
     "d": "Five chapters on turning one pillar piece into clips, threads, posts and an email, covering the hub-and-spoke structure, per-platform adaptation, a repeatable workflow, and what not to repurpose."
   },
   {
-    "s": "csp-header-toggle-builder",
-    "t": "tool",
-    "d": "Builds a Content-Security-Policy header by toggling directives and choosing their allowed sources. It assembles the header string live, flags the sources that weaken the policy, and lets you copy the result."
-  },
-  {
     "s": "content-voice-templates",
     "t": "ref",
     "d": "Voice guides and writing rules for four distinct content personas. Drop-in references for solo founders, indie creators, technical writers, and anonymous experts who need to write consistently across blog, social, email, and product copy."
@@ -363,6 +363,11 @@
     "s": "context-budget-planner",
     "t": "tool",
     "d": "Plan an agent's context window like a budget: allocate it across every consumer, watch the stacked bar, and find the overflow before production does."
+  },
+  {
+    "s": "context-window-gauges",
+    "t": "tool",
+    "d": "Visual context-window meter. Paste a prompt, see estimated token usage as gauges across major LLMs (Claude, GPT, Gemini, Llama, DeepSeek, Mistral)."
   },
   {
     "s": "context-windows-and-tokens-reference",
@@ -410,9 +415,19 @@
     "d": "The same cron string fires on different days in Linux cron, Quartz, Spring, AWS EventBridge, GitHub Actions and Kubernetes. A side by side reference to field counts, day-of-week numbers, the day-of-month OR day-of-week rule, time zones, daylight s..."
   },
   {
+    "s": "csp-header-toggle-builder",
+    "t": "tool",
+    "d": "Builds a Content-Security-Policy header by toggling directives and choosing their allowed sources. It assembles the header string live, flags the sources that weaken the policy, and lets you copy the result."
+  },
+  {
     "s": "csp-header-visual-builder",
     "t": "tool",
     "d": "Build Content-Security-Policy headers visually. Pick directives, toggle keywords, add custom hosts, copy as a header / meta tag / Express snippet."
+  },
+  {
+    "s": "csprng-passphrase-maker",
+    "t": "tool",
+    "d": "Generate strong passwords and passphrases in your browser using the cryptographic random source (`crypto.getRandomValues`, never `Math.random`). See an entropy estimate in bits, a strength label, and copy any result with one click. No server, no t..."
   },
   {
     "s": "csrf-and-xss-reference",
@@ -420,34 +435,9 @@
     "d": "A plain-language reference on the two most common web application attacks: cross-site request forgery (CSRF) and cross-site scripting (XSS). It covers what each attack actually is, how it works step by step, the real defenses that stop it, and how..."
   },
   {
-    "s": "css-keyframes-builder",
+    "s": "css-box-model-explorer",
     "t": "tool",
-    "d": "Build CSS @keyframes animations visually. Set the name, duration, delay, timing function, iteration count, direction, and fill mode, edit keyframe stops with per-stop transform and opacity, preview the animation live, and copy the finished CSS wit..."
-  },
-  {
-    "s": "fluid-type-clamp-builder",
-    "t": "tool",
-    "d": "Compute a CSS `clamp()` for fluid typography and spacing from a min and max viewport and size, with correct `vw`-based linear interpolation and the math explained. No server, no tracking, no third-party scripts."
-  },
-  {
-    "s": "flexbox-property-visualizer",
-    "t": "tool",
-    "d": "An interactive CSS flexbox visualizer. Adjust the container and per-item flex properties, watch a live preview update, and copy the generated CSS. Everything runs in your browser with no external dependencies and works offline."
-  },
-  {
-    "s": "css-grid-areas-builder",
-    "t": "tool",
-    "d": "A visual CSS Grid builder. Set columns, rows, track sizes, and gaps, preview the grid live, name a few areas, and copy the generated CSS. No server, no tracking, no third-party scripts."
-  },
-  {
-    "s": "selector-specificity-breakdown",
-    "t": "tool",
-    "d": "Type any CSS selector and get its specificity as (a, b, c), with a plain-English breakdown of exactly what contributed. Switch to compare mode and it tells you which of two selectors wins a conflict and why. Runs entirely in your browser, no serve..."
-  },
-  {
-    "s": "csv-to-anything",
-    "t": "tool",
-    "d": "Convert CSV or TSV input to JSON, SQL inserts, Markdown table, or TypeScript types. Single HTML file."
+    "d": "An interactive CSS box model. Adjust content size, padding, border, and margin per side, toggle box-sizing, and see a live nested diagram with computed total dimensions plus copyable CSS. Everything runs in your browser with no external dependenci..."
   },
   {
     "s": "css-easing-curve-editor",
@@ -455,14 +445,29 @@
     "d": "A visual CSS `cubic-bezier()` easing editor with draggable control points, a live animation preview, and a copy button. No server, no tracking, no third-party scripts."
   },
   {
-    "s": "cli-http-request-builder",
+    "s": "css-gradient-composer",
     "t": "tool",
-    "d": "Fill in a form and get a properly quoted `curl` command in real time. Method, URL, query params, headers, body and auth, plus the common toggles. It only builds the string, it never sends your request. No server, no tracking, no external dependenc..."
+    "d": "Build CSS linear, radial, and conic gradients with a live preview and one-click copy."
   },
   {
-    "s": "cli-request-to-fetch-code",
+    "s": "css-grid-areas-builder",
     "t": "tool",
-    "d": "Paste a curl command and get JavaScript fetch and Python requests code, generated entirely in your browser."
+    "d": "A visual CSS Grid builder. Set columns, rows, track sizes, and gaps, preview the grid live, name a few areas, and copy the generated CSS. No server, no tracking, no third-party scripts."
+  },
+  {
+    "s": "css-keyframes-builder",
+    "t": "tool",
+    "d": "Build CSS @keyframes animations visually. Set the name, duration, delay, timing function, iteration count, direction, and fill mode, edit keyframe stops with per-stop transform and opacity, preview the animation live, and copy the finished CSS wit..."
+  },
+  {
+    "s": "csv-to-anything",
+    "t": "tool",
+    "d": "Convert CSV or TSV input to JSON, SQL inserts, Markdown table, or TypeScript types. Single HTML file."
+  },
+  {
+    "s": "custom-rate-token-cost",
+    "t": "tool",
+    "d": "Estimates the token count of a prompt and the API cost of running it at any provider's rates, with no API key and no calls."
   },
   {
     "s": "dark-mode-tester",
@@ -485,6 +490,11 @@
     "d": "Paste a date format pattern and see what it prints under UTS 35, date-fns, moment, POSIX strftime and .NET for a date and region you pick, then get the equivalent pattern in each, including the late-December week-year trap where `YYYY` prints next..."
   },
   {
+    "s": "date-span-business-days",
+    "t": "tool",
+    "d": "Exact time between two dates, business day counts with holiday exclusions, and add or subtract durations from any date, all in a single HTML file."
+  },
+  {
     "s": "dca-visualizer",
     "t": "tool",
     "d": "Compare deploying a fixed amount of capital all at once against spreading it across several months, on a price path you control."
@@ -493,11 +503,6 @@
     "s": "dca-vs-lump-sum-reference",
     "t": "ref",
     "d": "A plain-language reference on dollar-cost averaging versus investing a lump sum: what each one is, what the evidence actually says about returns, why the lower-regret choice is often not the higher-return one, and how to decide based on your own situation rather than a headline."
-  },
-  {
-    "s": "snowball-vs-avalanche-planner",
-    "t": "tool",
-    "d": "A single-file browser tool that compares the two common debt payoff methods, snowball and avalanche, and shows your debt-free date, total interest, and how much interest the plan saves against paying only minimums."
   },
   {
     "s": "dependency-supply-chain-reference",
@@ -525,11 +530,6 @@
     "d": "A plain-language reference on Docker: what images and containers are, how the Dockerfile builds layered images, the handful of commands you use daily, how volumes and ports connect a container to the outside world, and how containers differ from v..."
   },
   {
-    "s": "containerfile-practice-checker",
-    "t": "tool",
-    "d": "Paste a Dockerfile and get a list of best-practice warnings, each with a severity and a suggested fix. It is a static heuristic linter that reads your file line by line in the browser. No server, no tracking, no external dependencies."
-  },
-  {
     "s": "dockerignore-vs-gitignore-pattern-tester",
     "t": "tool",
     "d": "Paste one ignore file and a list of paths and see, path by path, whether git's .gitignore rules and Docker's .dockerignore rules each exclude it and which line decided, with the anchoring, trailing slash and re-include differences named."
@@ -555,24 +555,9 @@
     "d": "Paste a column of naive local timestamps and an IANA time zone to find every row that falls in a DST gap (never existed) or fold (happened twice), with its UTC value under the Temporal, Python and PostgreSQL rules, before you migrate the data."
   },
   {
-    "s": "date-span-business-days",
-    "t": "tool",
-    "d": "Exact time between two dates, business day counts with holiday exclusions, and add or subtract durations from any date, all in a single HTML file."
-  },
-  {
-    "s": "page-trust-signals-auditor",
-    "t": "tool",
-    "d": "Audit any web page's HTML for E-E-A-T signals: Experience, Expertise, Authoritativeness, Trust. Browser-only."
-  },
-  {
     "s": "eeat-signals-reference",
     "t": "ref",
     "d": "A plain-language reference on E-E-A-T: experience, expertise, authoritativeness, and trustworthiness, the qualities search and AI systems use to judge whether content deserves to rank and be cited."
-  },
-  {
-    "s": "true-hourly-rate-after-costs",
-    "t": "tool",
-    "d": "Single-file browser tool that divides income after expenses by every hour worked, billable and not, and reports your effective rate, the nominal rate, total hours and the per-hour gap between them."
   },
   {
     "s": "electron-appid-uninstall-guid-calculator",
@@ -630,9 +615,19 @@
     "d": "A searchable table mapping common emoji to their unicode code points and shortcodes (like :smile:). Search by name or shortcode, or paste an emoji to reverse-look-up its code points and shortcode. All data is embedded in the page."
   },
   {
+    "s": "emoji-text-favicon-maker",
+    "t": "tool",
+    "d": "Make a favicon from text, an emoji, or an uploaded image, right in your browser."
+  },
+  {
     "s": "env-example-drift-check",
     "t": "tool",
     "d": "Compare your .env.example (the committed reference) against your actual .env. Find missing variables, undocumented additions, and possible leaked secrets in either file."
+  },
+  {
+    "s": "epoch-seconds-ms-converter",
+    "t": "tool",
+    "d": "A single-file browser tool that converts a unix timestamp to UTC, local, and ISO 8601 time and back, detecting seconds versus milliseconds automatically and showing a relative time readout."
   },
   {
     "s": "etf-vs-index-fund-basics-reference",
@@ -670,24 +665,24 @@
     "d": "Paste a browser extension manifest and a list of URLs, and see per manifest key which URLs are granted and via exactly which match pattern, resolved entirely in your browser."
   },
   {
+    "s": "extension-media-type-lookup",
+    "t": "tool",
+    "d": "A fast, searchable lookup between file extensions and MIME (media) types, in both directions. Around 200 common types are built in as an inline table, so it works with no external dependencies and works offline."
+  },
+  {
+    "s": "failure-mode-prompts",
+    "t": "ref",
+    "d": "Production prompts that target specific failure modes of LLM behavior: AI slop, sycophantic recommendations, shallow code review, unstructured output. MIT licensed. Tested with Claude and GPT-4o."
+  },
+  {
     "s": "faq-schema-reference",
     "t": "ref",
     "d": "A plain-language reference on FAQ structured data: marking up question-and-answer content so search engines and AI systems understand it as questions and answers, when it helps, how to write FAQs that get used, and the rules that keep the markup valid and honest."
   },
   {
-    "s": "emoji-text-favicon-maker",
-    "t": "tool",
-    "d": "Make a favicon from text, an emoji, or an uploaded image, right in your browser."
-  },
-  {
     "s": "feature-flags-basics-reference",
     "t": "ref",
     "d": "A plain-language technical reference on feature flags for working developers."
-  },
-  {
-    "s": "media-command-by-task",
-    "t": "tool",
-    "d": "Task-first ffmpeg helper. Instead of digging through documentation, pick what you want to do (compress a video, make a GIF, trim a clip, extract the audio) and get the exact command, with every flag explained in plain language and honest warnings ..."
   },
   {
     "s": "filename-and-path-limits-reference",
@@ -700,6 +695,16 @@
     "d": "Five chapters comparing prompting, RAG and fine-tuning as ways to shape model output, what each one changes, what each costs, and how to choose between them or combine them."
   },
   {
+    "s": "flexbox-property-visualizer",
+    "t": "tool",
+    "d": "An interactive CSS flexbox visualizer. Adjust the container and per-item flex properties, watch a live preview update, and copy the generated CSS. Everything runs in your browser with no external dependencies and works offline."
+  },
+  {
+    "s": "fluid-type-clamp-builder",
+    "t": "tool",
+    "d": "Compute a CSS `clamp()` for fluid typography and spacing from a min and max viewport and size, with correct `vw`-based linear interpolation and the math explained. No server, no tracking, no third-party scripts."
+  },
+  {
     "s": "form-vs-smtp-email-validator",
     "t": "tool",
     "d": "Paste email addresses and see whether the browser's type=email rule, RFC 5322 and RFC 5321 each accept them, which rule decided each verdict, and the quoted form SMTP needs when they disagree."
@@ -708,6 +713,11 @@
     "s": "founder-customer-research-templates",
     "t": "ref",
     "d": "Plain-text templates for talking to your customers and prospects. Discovery interviews, churn calls, surveys, jobs-to-be-done worksheets, win/loss debriefs."
+  },
+  {
+    "s": "four-percentage-questions",
+    "t": "tool",
+    "d": "Four common percentage questions with clearly labeled inputs and live answers. No server, no tracking, no third-party scripts."
   },
   {
     "s": "geo-audit-checklist",
@@ -720,19 +730,9 @@
     "d": "A plain-language reference on the fundamentals of Git: the three areas your work moves through, the core commands you use every day, how branches and merging work, the difference between rebase and merge, how to undo changes safely, and what .gitignore is for."
   },
   {
-    "s": "version-control-command-by-task",
-    "t": "tool",
-    "d": "From 'I want to...' to the exact git command. A task-first git helper for people who know what they want but not the incantation. Search for the goal in plain words ('undo last commit', 'delete branch', 'force push'), pick the task, and get the co..."
-  },
-  {
     "s": "github-actions-expression-evaluator",
     "t": "tool",
     "d": "Evaluate a GitHub Actions `${{ }}` expression against a context JSON and see every type cast the runner applied, including the four casts where the runner disagrees with JavaScript."
-  },
-  {
-    "s": "css-gradient-composer",
-    "t": "tool",
-    "d": "Build CSS linear, radial, and conic gradients with a live preview and one-click copy."
   },
   {
     "s": "graphql-basics-reference",
@@ -743,11 +743,6 @@
     "s": "gzip-size-estimator",
     "t": "tool",
     "d": "Paste text or code and see its raw byte size versus gzip and deflate compressed size, right in your browser. No server, no tracking, no third-party scripts."
-  },
-  {
-    "s": "md5-sha-hash-calculator",
-    "t": "tool",
-    "d": "Compute MD5, SHA-1, SHA-256, and SHA-512 hashes locally in your browser."
   },
   {
     "s": "hash-type-ranker",
@@ -763,6 +758,11 @@
     "s": "heading-outline-checker",
     "t": "tool",
     "d": "A clean heading tree, and the structure problems search engines and screen readers trip on."
+  },
+  {
+    "s": "hex-rgb-hsl-hsv-converter",
+    "t": "tool",
+    "d": "Convert a color between HEX, RGB, HSL, and HSV with a live swatch. No server, no tracking, no third-party scripts."
   },
   {
     "s": "htaccess-rewrite-rule-builder",
@@ -820,19 +820,19 @@
     "d": "A plain-language reference on idempotency in APIs. It covers what idempotent means, which HTTP methods are safe and idempotent, how idempotency keys make POST requests safe to retry the way payment APIs do, why at-least-once delivery forces you to..."
   },
   {
-    "s": "local-image-shrinker",
+    "s": "idle-subscription-tally",
     "t": "tool",
-    "d": "Compress and resize images in your browser. Fully local, no upload, no account."
+    "d": "Totals your recurring subscriptions into a yearly figure, a monthly figure, and the annual cost of the ones you marked idle."
+  },
+  {
+    "s": "image-dominant-palette",
+    "t": "tool",
+    "d": "Extract a dominant color palette from any image, right in your browser. No server, no tracking, no third-party scripts."
   },
   {
     "s": "image-formats-reference",
     "t": "ref",
     "d": "A plain-language reference on the image formats used on the web: JPEG, PNG, GIF, WebP, AVIF, and SVG. It covers the concepts that separate them (lossy versus lossless, transparency, animation, raster versus vector), what each format is good at, a ..."
-  },
-  {
-    "s": "svg-placeholder-data-uri",
-    "t": "tool",
-    "d": "Generate lightweight placeholder images as inline SVG data URIs. No raster encoding, no network request. Set the size, colors, label, and style, then copy the output in the format you need."
   },
   {
     "s": "image-seo-and-alt-text-reference",
@@ -848,6 +848,11 @@
     "s": "incident-runbook-skeletons",
     "t": "ref",
     "d": "Ten incident response runbooks following a common skeleton: trigger, immediate, investigation, containment, eradication, recovery, post-incident."
+  },
+  {
+    "s": "income-to-home-price-calculator",
+    "t": "tool",
+    "d": "How much home your income supports, before a lender ever runs the numbers."
   },
   {
     "s": "indie-newsletter-launch-checklist",
@@ -875,14 +880,14 @@
     "d": "A plain-language reference on inflation and real returns: the difference between the number on your statement and what that money can actually buy."
   },
   {
+    "s": "inflation-break-even-return",
+    "t": "tool",
+    "d": "See how inflation erodes purchasing power over time and what nominal return you need just to break even."
+  },
+  {
     "s": "internal-linking-hub-spoke-reference",
     "t": "ref",
     "d": "A plain-language reference on the hub-and-spoke model of internal linking: organizing your site so a central hub page on a topic links to detailed spoke pages and they link back, building topic authority and helping both readers and search engines understand your site."
-  },
-  {
-    "s": "overdue-invoice-fee-calculator",
-    "t": "tool",
-    "d": "Takes an invoice amount, due date, flat fee, annual rate and grace period, then returns days overdue, interest accrued and the total owed, stamped current or past due; one HTML file, nothing leaves the browser."
   },
   {
     "s": "invoice-total-builder",
@@ -890,9 +895,24 @@
     "d": "Builds an invoice from line items, applies a discount and a tax rate, and totals it. Discount applies to the subtotal first, then tax applies to the discounted amount."
   },
   {
+    "s": "ipv4-cidr-breakdown",
+    "t": "tool",
+    "d": "Enter an IPv4 address with a CIDR prefix (for example `192.168.1.0/24`) and get the full breakdown: network address, broadcast address, netmask, wildcard mask, first and last usable host, total and usable host counts, and a binary view of the addr..."
+  },
+  {
+    "s": "js-regex-capture-tester",
+    "t": "tool",
+    "d": "A single-file browser tool that tests a JavaScript regular expression against sample text with live match highlighting, capture groups, match positions, and a common-pattern reference."
+  },
+  {
     "s": "json-format-minify-validate",
     "t": "tool",
     "d": "Formats, minifies, and validates JSON in the browser. It uses the browser's own JSON parser, so what it accepts matches what your code will accept, and on an error it reports the parser's message, which usually names where the problem is."
+  },
+  {
+    "s": "json-ld-business-examples",
+    "t": "ref",
+    "d": "Real-world JSON-LD schema examples for every business type. Production-grade, ready to study and adapt."
   },
   {
     "s": "json-ld-form-builder",
@@ -900,9 +920,9 @@
     "d": "Builds valid JSON-LD structured data for a local business, organization, software application, or article."
   },
   {
-    "s": "jsonpath-live-matcher",
+    "s": "json-ld-markup-builder",
     "t": "tool",
-    "d": "Paste JSON and a JSONPath expression, see the matched values and their paths live, in your browser. No server, no tracking, no third-party scripts."
+    "d": "Generate JSON-LD schema markup for 12 schema types. Browser-only, no signup, no API calls."
   },
   {
     "s": "json-precision-auditor",
@@ -910,9 +930,9 @@
     "d": "Paste JSON and see which number literals change value when parsed into IEEE 754 doubles, including the ones that re-print byte-for-byte identical to what you pasted."
   },
   {
-    "s": "json-schema-to-tool-definition",
+    "s": "json-query-diff-convert",
     "t": "tool",
-    "d": "Paste a JSON Schema and generate a function/tool-calling definition in both the OpenAI function-calling format and the Anthropic tool format. No server, no tracking, no third-party scripts."
+    "d": "Format, validate, query (JSONPath), diff, and convert JSON entirely in your browser. No upload, no ads, no tracking."
   },
   {
     "s": "json-sample-to-go-structs",
@@ -925,14 +945,19 @@
     "d": "Paste a JSON sample and generate a JSON Schema (draft 2020-12) that describes its shape. The tool infers types, marks present keys as required, builds item schemas for arrays, recurses into nested objects, detects common string formats, and turns ..."
   },
   {
+    "s": "json-schema-to-tool-definition",
+    "t": "tool",
+    "d": "Paste a JSON Schema and generate a function/tool-calling definition in both the OpenAI function-calling format and the Anthropic tool format. No server, no tracking, no third-party scripts."
+  },
+  {
     "s": "json-value-to-ts-interfaces",
     "t": "tool",
     "d": "Paste any JSON value, get TypeScript interface declarations. Single HTML file."
   },
   {
-    "s": "json-query-diff-convert",
+    "s": "jsonpath-live-matcher",
     "t": "tool",
-    "d": "Format, validate, query (JSONPath), diff, and convert JSON entirely in your browser. No upload, no ads, no tracking."
+    "d": "Paste JSON and a JSONPath expression, see the matched values and their paths live, in your browser. No server, no tracking, no third-party scripts."
   },
   {
     "s": "jwt-claims-reader",
@@ -975,6 +1000,11 @@
     "d": "A landing page exists to get one specific action from a visitor: sign up, buy, book, subscribe. It converts when the visitor quickly understands what is offered, believes it is for them, trusts you enough to act, and meets little friction in doing so."
   },
   {
+    "s": "layered-box-shadow-builder",
+    "t": "tool",
+    "d": "Visual CSS box-shadow builder with live preview, stacked layers, inset support, and copy-ready output."
+  },
+  {
     "s": "lead-magnet-playbook-reference",
     "t": "ref",
     "d": "A plain-language reference on lead magnets: the free thing you offer in exchange for an email address."
@@ -995,11 +1025,6 @@
     "d": "Small, public-domain evaluation datasets for LLM applications. Plus the scoring scripts and format spec so you can actually use them."
   },
   {
-    "s": "broken-llm-json-diagnoser",
-    "t": "tool",
-    "d": "Paste the broken JSON an LLM just handed you, get valid JSON back, plus a named diagnosis for every repair and the prompt change that prevents it next time."
-  },
-  {
     "s": "llm-judge-bias-correction",
     "t": "tool",
     "d": "Paste an LLM judge's confusion matrix from a human-labeled calibration set and get a prediction-powered corrected pass rate with a confidence interval, beside Rogan-Gladen and its refusal states."
@@ -1017,17 +1042,17 @@
   {
     "s": "llm-provider-price-json",
     "t": "ref",
-    "d": "Machine-readable pricing for major LLM providers. JSON files, community-maintained, structured for programmatic use."
-  },
-  {
-    "s": "llm-stop-reasons-reference",
-    "t": "ref",
-    "d": "A plain-language reference that maps every documented reason the Anthropic, OpenAI and Gemini APIs give for ending a response to what the calling code should do next: use the output, continue, retry with more room, fall back, or show the user. It ..."
+    "d": "Machine-readable pricing for major LLM providers. JSON files, open to contributions, structured for programmatic use."
   },
   {
     "s": "llm-sse-dump-reassembler",
     "t": "tool",
     "d": "Paste a raw Server-Sent Events dump from a streaming LLM response and get it parsed, reassembled, and diagnosed in your browser."
+  },
+  {
+    "s": "llm-stop-reasons-reference",
+    "t": "ref",
+    "d": "A plain-language reference that maps every documented reason the Anthropic, OpenAI and Gemini APIs give for ending a response to what the calling code should do next: use the output, continue, retry with more room, fall back, or show the user. It ..."
   },
   {
     "s": "llm-timeout-budget",
@@ -1038,11 +1063,6 @@
     "s": "llm-usage-normalizer",
     "t": "tool",
     "d": "Paste a raw usage object from Anthropic Messages, OpenAI Responses or Chat Completions, or Gemini generateContent. It names each field under that provider's own definition, rebuilds total input, cache read, cache write, uncached input, reasoning a..."
-  },
-  {
-    "s": "local-llm-vram-arithmetic",
-    "t": "tool",
-    "d": "Estimate the GPU memory a local LLM needs, with the arithmetic shown, an honest range instead of a fake-precise number, and a fits-or-not verdict for common GPUs."
   },
   {
     "s": "llms-txt-file-builder",
@@ -1065,9 +1085,24 @@
     "d": "A plain-language reference on what local-first software actually means, the architecture patterns behind it, and the honest tradeoffs, written by practitioners who build local-first tools."
   },
   {
+    "s": "local-image-shrinker",
+    "t": "tool",
+    "d": "Compress and resize images in your browser. Fully local, no upload, no account."
+  },
+  {
+    "s": "local-llm-vram-arithmetic",
+    "t": "tool",
+    "d": "Estimate the GPU memory a local LLM needs, with the arithmetic shown, an honest range instead of a fake-precise number, and a fits-or-not verdict for common GPUs."
+  },
+  {
     "s": "local-llm-vs-api-reference",
     "t": "ref",
     "d": "A plain-language reference on running an AI model locally versus calling a provider API: what each means, the real tradeoffs in cost, privacy, capability, and effort, and when each one fits."
+  },
+  {
+    "s": "local-svg-minifier",
+    "t": "tool",
+    "d": "Strip and minify SVG markup in your browser: no upload, no network, nothing leaves your machine."
   },
   {
     "s": "logging-and-observability-basics-reference",
@@ -1080,24 +1115,24 @@
     "d": "Generate lorem ipsum placeholder text in your browser. No server, no tracking, no third-party scripts."
   },
   {
-    "s": "markdown-live-html-copy",
-    "t": "tool",
-    "d": "Live markdown to HTML preview with one-click copy, in a single HTML file."
-  },
-  {
     "s": "markdown-everyday-syntax-reference",
     "t": "ref",
     "d": "A plain-language reference for practical Markdown: the syntax you actually look up when writing a README, an issue, or docs. It covers headings, emphasis, lists, links, images, code, blockquotes, tables, task lists, and the escaping and line-break..."
   },
   {
-    "s": "markdown-table-visual-editor",
-    "t": "tool",
-    "d": "Build a table visually and copy clean GitHub Flavored Markdown."
-  },
-  {
     "s": "markdown-heading-toc-linker",
     "t": "tool",
     "d": "Generate a linked table of contents from markdown headings, entirely in your browser."
+  },
+  {
+    "s": "markdown-live-html-copy",
+    "t": "tool",
+    "d": "Live markdown to HTML preview with one-click copy, in a single HTML file."
+  },
+  {
+    "s": "markdown-table-visual-editor",
+    "t": "tool",
+    "d": "Build a table visually and copy clean GitHub Flavored Markdown."
   },
   {
     "s": "mcp-2026-spec-migration-reference",
@@ -1110,14 +1145,19 @@
     "d": "A plain-language reference on the Model Context Protocol (MCP): what it is, why it exists, the primitives it defines (tools, resources, and prompts), how clients and servers relate, how they talk to each other, and a minimal mental model you can build from."
   },
   {
-    "s": "mcp-server-config-builder",
-    "t": "tool",
-    "d": "Build and validate MCP (Model Context Protocol) server configuration JSON in your browser. MCP is an open protocol for connecting tools and data sources to LLM clients; clients read a JSON config listing the servers to connect to. Getting that JSO..."
-  },
-  {
     "s": "mcp-header-annotation-validator",
     "t": "tool",
     "d": "Paste an MCP tool definition and find out, clause by clause, whether a conforming Streamable HTTP client will silently delete it from `tools/list` because of an `x-mcp-header` annotation."
+  },
+  {
+    "s": "mcp-public-servers-directory",
+    "t": "ref",
+    "d": "A directory of public MCP (Model Context Protocol) servers, open to contributions. Find one to use, or list yours."
+  },
+  {
+    "s": "mcp-server-config-builder",
+    "t": "tool",
+    "d": "Build and validate MCP (Model Context Protocol) server configuration JSON in your browser. MCP is an open protocol for connecting tools and data sources to LLM clients; clients read a JSON config listing the servers to connect to. Getting that JSO..."
   },
   {
     "s": "mcp-server-minimal-templates",
@@ -1130,14 +1170,14 @@
     "d": "Paste an MCP client config and get a privilege inventory: which servers launch a subprocess as your user, how mutable each code reference is, and which secrets you hand each one."
   },
   {
-    "s": "mcp-public-servers-directory",
-    "t": "ref",
-    "d": "A community-maintained directory of public MCP (Model Context Protocol) servers. Find one to use, or list yours."
-  },
-  {
     "s": "mcp-state-token-designer",
     "t": "tool",
     "d": "Design the binding set that goes inside an MCP `requestState` token, mint one with real WebCrypto HMAC-SHA-256 in the browser, then read the residual table: which attack each binding stops, and the one attack that none of them stop."
+  },
+  {
+    "s": "mcp-tool-description-scanner",
+    "t": "tool",
+    "d": "Paste an MCP server's tool definitions and statically scan them for prompt injection, hidden characters, tool shadowing, and exfiltration-shaped parameters before you install it."
   },
   {
     "s": "mcp-tool-name-portability-checker",
@@ -1145,9 +1185,14 @@
     "d": "Paste an MCP server's tools/list result (or a plain list of tool names) and see, name by name, which documented consumer rule accepts it as is: the MCP spec, the Anthropic Messages API, OpenAI Chat Completions and the Gemini API. It also flags nam..."
   },
   {
-    "s": "mcp-tool-description-scanner",
+    "s": "md5-sha-hash-calculator",
     "t": "tool",
-    "d": "Paste an MCP server's tool definitions and statically scan them for prompt injection, hidden characters, tool shadowing, and exfiltration-shaped parameters before you install it."
+    "d": "Compute MD5, SHA-1, SHA-256, and SHA-512 hashes locally in your browser."
+  },
+  {
+    "s": "media-command-by-task",
+    "t": "tool",
+    "d": "Task-first ffmpeg helper. Instead of digging through documentation, pick what you want to do (compress a video, make a GIF, trim a clip, extract the audio) and get the exact command, with every flag explained in plain language and honest warnings ..."
   },
   {
     "s": "meta-og-tag-generator",
@@ -1165,19 +1210,9 @@
     "d": "Solve the retry-amplification fixed point for a service and its dependency, enumerate every equilibrium, and trace the hysteresis loop between the tipping point and the recovery point."
   },
   {
-    "s": "extension-media-type-lookup",
-    "t": "tool",
-    "d": "A fast, searchable lookup between file extensions and MIME (media) types, in both directions. Around 200 common types are built in as an inline table, so it works with no external dependencies and works offline."
-  },
-  {
     "s": "minified-stack-frame-resolver",
     "t": "tool",
     "d": "Paste a production stack trace and its source map, get the original file, line and column for every frame, with the off by one column correction applied and every frame it changes flagged."
-  },
-  {
-    "s": "browser-fake-test-data",
-    "t": "tool",
-    "d": "Generate fake test data in your browser. No server, no tracking, no third-party scripts."
   },
   {
     "s": "model-pickle-scanner",
@@ -1190,19 +1225,29 @@
     "d": "Paste text that an encoding mistake mangled, recover the original exactly, see the full set of codecs that could have caused the damage, and get the positions that cannot be recovered at all."
   },
   {
-    "s": "income-to-home-price-calculator",
+    "s": "monthly-compounding-growth-chart",
     "t": "tool",
-    "d": "How much home your income supports, before a lender ever runs the numbers."
+    "d": "Shows how a starting amount and monthly contributions grow over time with monthly compounding. It returns the ending balance, the total you put in, and the growth on top, and plots the balance year by year with contributions and growth shaded separately."
+  },
+  {
+    "s": "multi-provider-webhook-verifier",
+    "t": "tool",
+    "d": "Verify webhook signatures from Stripe, GitHub, Slack, Twilio, and any HMAC-based service. Runs entirely in your browser."
+  },
+  {
+    "s": "multi-zone-meeting-picker",
+    "t": "tool",
+    "d": "A single-file world clock and meeting planner. Track the current time across any set of zones, then pick a moment to see it everywhere at once and find the working-hours overlap for a call."
+  },
+  {
+    "s": "naming-case-converter",
+    "t": "tool",
+    "d": "Convert text between camelCase, snake_case, kebab-case, CONSTANT_CASE, and more."
   },
   {
     "s": "net-worth-snapshot",
     "t": "tool",
     "d": "Assets minus what you owe, on one clean sheet."
-  },
-  {
-    "s": "base-2-to-36-converter",
-    "t": "tool",
-    "d": "Convert an integer between binary, octal, decimal, hexadecimal, and any base from 2 to 36, in your browser. No server, no tracking, no third-party scripts."
   },
   {
     "s": "oauth-and-sso-basics-reference",
@@ -1218,6 +1263,11 @@
     "s": "offer-comparison-calculator",
     "t": "tool",
     "d": "Compare two job offers side by side, fully in your browser. Base salary, signing bonus, annual bonus, equity, 401k match, benefits, PTO, and commute cost, with a live component-by-component difference table. No server, no tracking, no external dep..."
+  },
+  {
+    "s": "offline-readme-badges",
+    "t": "tool",
+    "d": "Generate README status badges as pure inline SVG with copy-ready markdown and HTML embeds - no badge service, no rate limits, works offline."
   },
   {
     "s": "og-card-from-text",
@@ -1255,14 +1305,19 @@
     "d": "A battle-tested README structure for open source projects. Skip the AI cliches. Use the structure that actually answers what visitors want to know."
   },
   {
-    "s": "csprng-passphrase-maker",
+    "s": "overdue-invoice-fee-calculator",
     "t": "tool",
-    "d": "Generate strong passwords and passphrases in your browser using the cryptographic random source (`crypto.getRandomValues`, never `Math.random`). See an entropy estimate in bits, a strength label, and copy any result with one click. No server, no t..."
+    "d": "Takes an invoice amount, due date, flat fee, annual rate and grace period, then returns days overdue, interest accrued and the total owed, stamped current or past due; one HTML file, nothing leaves the browser."
   },
   {
-    "s": "password-hashing-reference",
-    "t": "ref",
-    "d": "A plain-language reference on how to store user passwords safely. It covers why plaintext, encryption, and fast hashes are all wrong for this job, what salting and peppering actually do, the three algorithms worth using (bcrypt, scrypt, argon2), h..."
+    "s": "page-trust-signals-auditor",
+    "t": "tool",
+    "d": "Audit any web page's HTML for E-E-A-T signals: Experience, Expertise, Authoritativeness, Trust. Browser-only."
+  },
+  {
+    "s": "passphrase-text-encrypt",
+    "t": "tool",
+    "d": "Encrypt and decrypt text in your browser with a passphrase using the Web Crypto API. The output is a portable base64 blob. Nothing leaves your browser."
   },
   {
     "s": "password-entropy-crack-time",
@@ -1270,14 +1325,14 @@
     "d": "Estimates a password's character-set entropy in bits and a rough offline crack time, scoring it from very weak to very strong."
   },
   {
+    "s": "password-hashing-reference",
+    "t": "ref",
+    "d": "A plain-language reference on how to store user passwords safely. It covers why plaintext, encryption, and fast hashes are all wrong for this job, what salting and peppering actually do, the three algorithms worth using (bcrypt, scrypt, argon2), h..."
+  },
+  {
     "s": "pdf-page-merge-split-rotate",
     "t": "tool",
     "d": "Merge, split, reorder and rotate PDF pages entirely in your browser. Parses the real cross reference chain, names every file it refuses, and lists per file the structures it does not carry across before you download."
-  },
-  {
-    "s": "four-percentage-questions",
-    "t": "tool",
-    "d": "Four common percentage questions with clearly labeled inputs and live answers. No server, no tracking, no third-party scripts."
   },
   {
     "s": "permission-email-vs-spam",
@@ -1300,19 +1355,14 @@
     "d": "A practical runbook for creators and small operators who depend on platforms they do not control. It covers how to prepare before anything goes wrong, how to recognize a reach collapse or suspension, what to do in the first hours, how to appeal, and how to rebuild."
   },
   {
-    "s": "allocation-drift-rebalancer",
+    "s": "position-size-risk-math",
     "t": "tool",
-    "d": "Set target allocations across buckets, enter what you currently hold in each, and get the exact dollar amount to buy or trim in every bucket to return to target."
+    "d": "**Not financial advice.** This is a math calculator. It does no recommendations, no live data, no advice tailored to your situation. Position sizing without a tested edge is just slower losing. Pair this with your own backtested rules and a licens..."
   },
   {
     "s": "position-sizing-and-risk-reference",
     "t": "ref",
     "d": "A plain-language reference on position sizing: deciding how much to put into a single position based on how much you are willing to lose, not on how confident you feel."
-  },
-  {
-    "s": "position-size-risk-math",
-    "t": "tool",
-    "d": "**Not financial advice.** This is a math calculator. It does no recommendations, no live data, no advice tailored to your situation. Position sizing without a tested edge is just slower losing. Pair this with your own backtested rules and a licens..."
   },
   {
     "s": "pricing-page-patterns",
@@ -1360,14 +1410,14 @@
     "d": "Compare two versions of a prompt and see exactly what changed. Word, character, and line-level diffs. Single HTML file, browser-only."
   },
   {
-    "s": "prompt-injection-defense-reference",
-    "t": "ref",
-    "d": "Defensive reference for people building on language models, covering direct versus indirect injection, the controls that reduce risk, the ones that only feel safe, and least-privilege design."
-  },
-  {
     "s": "prompt-injection-attack-corpus",
     "t": "ref",
     "d": "A categorized corpus of prompt injection attempts. Use to test your LLM product's defenses before attackers do."
+  },
+  {
+    "s": "prompt-injection-defense-reference",
+    "t": "ref",
+    "d": "Defensive reference for people building on language models, covering direct versus indirect injection, the controls that reduce risk, the ones that only feel safe, and least-privilege design."
   },
   {
     "s": "prompt-model-side-by-side",
@@ -1378,16 +1428,6 @@
     "s": "prompt-template-preflight",
     "t": "tool",
     "d": "Paste a prompt template and get a local report: unfilled variables, an approximate token and length estimate, flagged prompt-injection patterns, and simple quality checks. No server, no tracking, no third-party scripts."
-  },
-  {
-    "s": "failure-mode-prompts",
-    "t": "ref",
-    "d": "Production prompts that target specific failure modes of LLM behavior: AI slop, sycophantic recommendations, shallow code review, unstructured output. MIT licensed. Tested with Claude and GPT-4o."
-  },
-  {
-    "s": "context-window-gauges",
-    "t": "tool",
-    "d": "Visual context-window meter. Paste a prompt, see estimated token usage as gauges across major LLMs (Claude, GPT, Gemini, Llama, DeepSeek, Mistral)."
   },
   {
     "s": "prosegrain",
@@ -1410,11 +1450,6 @@
     "d": "Five chapters walking the RAG loop end to end: chunking documents, embeddings, retrieval and ranking, grounding answers in sources with citations, and when RAG is the wrong tool."
   },
   {
-    "s": "chunking-strategy-compare",
-    "t": "tool",
-    "d": "See how four different chunking strategies split your text. Side by side."
-  },
-  {
     "s": "rag-evaluation-rubrics",
     "t": "ref",
     "d": "Practical evaluation rubrics for RAG (retrieval-augmented generation) systems. Concrete checks, not vague metrics."
@@ -1423,11 +1458,6 @@
     "s": "rag-ingest-injection-scanner",
     "t": "tool",
     "d": "Drop an HTML page or a .docx you are about to index and see every character a text extractor hands the model that a reader never sees: hidden runs, clipped text, off-canvas payloads."
-  },
-  {
-    "s": "retry-after-probe",
-    "t": "tool",
-    "d": "Probe a URL with N requests per second from your browser. See when it 429s, what Retry-After it returns, and how rate-limit headers behave."
   },
   {
     "s": "rate-limiting-and-abuse-reference",
@@ -1445,14 +1475,14 @@
     "d": "Audit a GitHub README for AI-generated cliche patterns. Single HTML file, BYOK Claude API, MIT licensed. No build step, no backend. Deploy free via GitHub Pages."
   },
   {
-    "s": "inflation-break-even-return",
-    "t": "tool",
-    "d": "See how inflation erodes purchasing power over time and what nominal return you need just to break even."
-  },
-  {
     "s": "redirects-301-vs-302-reference",
     "t": "ref",
     "d": "A redirect sends a visitor or a crawler from one URL to another."
+  },
+  {
+    "s": "redos-evil-input-finder",
+    "t": "tool",
+    "d": "Browser-based ReDoS checker. Detects catastrophic-backtracking patterns and synthesizes evil inputs to demonstrate the worst case."
   },
   {
     "s": "refund-and-chargeback-policy-reference",
@@ -1468,16 +1498,6 @@
     "s": "regex-diagram-playground",
     "t": "tool",
     "d": "An open-source regex playground: live match highlighting, plain-English explanation, structure diagram, and ReDoS warnings. All client-side."
-  },
-  {
-    "s": "redos-evil-input-finder",
-    "t": "tool",
-    "d": "Browser-based ReDoS checker. Detects catastrophic-backtracking patterns and synthesizes evil inputs to demonstrate the worst case."
-  },
-  {
-    "s": "js-regex-capture-tester",
-    "t": "tool",
-    "d": "A single-file browser tool that tests a JavaScript regular expression against sample text with live match highlighting, capture groups, match positions, and a common-pattern reference."
   },
   {
     "s": "regex-tester-with-explainer",
@@ -1508,6 +1528,11 @@
     "s": "retail-vs-smart-money-field-guide",
     "t": "ref",
     "d": "A plain-language reference for what people mean by \"retail\" and \"smart money,\" what market data can and cannot tell you about each, and the common ways the distinction gets misread."
+  },
+  {
+    "s": "retry-after-probe",
+    "t": "tool",
+    "d": "Probe a URL with N requests per second from your browser. See when it 429s, what Retry-After it returns, and how rate-limit headers behave."
   },
   {
     "s": "retry-backoff-calculator",
@@ -1545,11 +1570,6 @@
     "d": "Solve for the monthly amount, or for how long the goal takes."
   },
   {
-    "s": "json-ld-markup-builder",
-    "t": "tool",
-    "d": "Generate JSON-LD schema markup for 12 schema types. Browser-only, no signup, no API calls."
-  },
-  {
     "s": "schema-types-overview-reference",
     "t": "ref",
     "d": "A reference on choosing and applying structured data types, covering the types most sites need, required and recommended properties, validation, and marking up only what is on the page."
@@ -1585,6 +1605,11 @@
     "d": "A pre-launch security and legal checklist for solo builders shipping web products. About 250 items: secrets, headers, auth, authorization, input/output, rate limits, data handling, AI/LLM specifics, plus privacy policy, GDPR/CCPA rights, vendor management, business protection."
   },
   {
+    "s": "selector-specificity-breakdown",
+    "t": "tool",
+    "d": "Type any CSS selector and get its specificity as (a, b, c), with a plain-English breakdown of exactly what contributed. Switch to compare mode and it tells you which of two selectors wins a conflict and why. Runs entirely in your browser, no serve..."
+  },
+  {
     "s": "semantic-versioning-reference",
     "t": "ref",
     "d": "Semantic Versioning (SemVer) is a naming convention for software releases that turns a version number into a promise about compatibility. It gives every release a three-part number so that anyone depending on your code can predict, at a glance, wh..."
@@ -1593,6 +1618,11 @@
     "s": "serp-truncation-preview",
     "t": "tool",
     "d": "See how your page looks in search before it ships, with truncation estimates."
+  },
+  {
+    "s": "service-worker-webhook-inspector",
+    "t": "tool",
+    "d": "Local webhook inspector. Registers a Service Worker that intercepts requests to a configured path on the same origin and displays them in real time."
   },
   {
     "s": "session-cookie-auditor",
@@ -1630,9 +1660,9 @@
     "d": "A complete BYOK SaaS scaffolded into one HTML file. Free tier with daily limit, Pro tier unlocked by license code, key never leaves the user's browser."
   },
   {
-    "s": "url-list-to-sitemap",
+    "s": "single-file-shell-portfolio",
     "t": "tool",
-    "d": "Turns a list of page URLs into a valid sitemap.xml, with lastmod, changefreq, and priority on every entry."
+    "d": "A single-file personal portfolio styled as an interactive terminal. Visitors type commands (help, about, projects, contact) and get formatted output."
   },
   {
     "s": "skill-file-linter",
@@ -1640,9 +1670,9 @@
     "d": "Lint a Claude Skill SKILL.md file for spec compliance and triggering quality. Browser-only, single HTML file."
   },
   {
-    "s": "title-to-url-slug",
+    "s": "snowball-vs-avalanche-planner",
     "t": "tool",
-    "d": "A single-file browser tool that turns a title or phrase into a clean URL slug: lowercase, hyphen-separated, punctuation removed, accents optionally stripped, with optional stop-word removal and a length cap."
+    "d": "A single-file browser tool that compares the two common debt payoff methods, snowball and avalanche, and shows your debt-free date, total interest, and how much interest the plan saves against paying only minimums."
   },
   {
     "s": "solebidder",
@@ -1670,11 +1700,6 @@
     "d": "Prices your coding-agent sessions at list, ranks what to fix, and scans them for leaked secrets, entirely on your own machine. Formerly auditrail."
   },
   {
-    "s": "sql-pretty-minify",
-    "t": "tool",
-    "d": "Pretty-print and minify SQL in your browser. No server, no tracking, no third-party scripts."
-  },
-  {
     "s": "sql-injection-basics-reference",
     "t": "ref",
     "d": "A plain-language reference on SQL injection: the vulnerability that lets an attacker change the meaning of a database query by feeding it crafted input. It covers what the attack is, how string-concatenated queries get exploited, why parameterized..."
@@ -1688,6 +1713,11 @@
     "s": "sql-joins-reference",
     "t": "ref",
     "d": "A plain-language reference on SQL joins: the operations that combine rows from two or more tables. It covers each join type (INNER, LEFT, RIGHT, FULL OUTER, CROSS, and self joins) with small example tables and the exact result rows, plus the mista..."
+  },
+  {
+    "s": "sql-pretty-minify",
+    "t": "tool",
+    "d": "Pretty-print and minify SQL in your browser. No server, no tracking, no third-party scripts."
   },
   {
     "s": "sqlite-column-affinity-auditor",
@@ -1725,11 +1755,6 @@
     "d": "Paste one string literal with its quotes and see it evaluated under six escape grammars at once, per source span, with the disagreements marked."
   },
   {
-    "s": "json-ld-business-examples",
-    "t": "ref",
-    "d": "Real-world JSON-LD schema examples for every business type. Production-grade, ready to study and adapt."
-  },
-  {
     "s": "structured-output-and-json-mode-reference",
     "t": "ref",
     "d": "A plain-language reference on getting reliable structured output from language models: JSON mode, tool and function calling, schema enforcement, validation and retries, prompting for strict JSON, and the failure modes to expect."
@@ -1740,19 +1765,9 @@
     "d": "A plain-language reference on IPv4 addressing and subnetting. It covers what an IP address and subnet mask are, CIDR slash notation, the difference between network, broadcast, and host addresses, how to compute the range a subnet covers, the priva..."
   },
   {
-    "s": "idle-subscription-tally",
+    "s": "svg-placeholder-data-uri",
     "t": "tool",
-    "d": "Totals your recurring subscriptions into a yearly figure, a monthly figure, and the annual cost of the ones you marked idle."
-  },
-  {
-    "s": "offline-readme-badges",
-    "t": "tool",
-    "d": "Generate README status badges as pure inline SVG with copy-ready markdown and HTML embeds - no badge service, no rate limits, works offline."
-  },
-  {
-    "s": "local-svg-minifier",
-    "t": "tool",
-    "d": "Strip and minify SVG markup in your browser: no upload, no network, nothing leaves your machine."
+    "d": "Generate lightweight placeholder images as inline SVG data URIs. No raster encoding, no network request. Set the size, colors, label, and style, then copy the output in the format you need."
   },
   {
     "s": "system-prompt-leak-tester",
@@ -1763,21 +1778,6 @@
     "s": "temperature-top-p-playground",
     "t": "tool",
     "d": "Drag temperature, top_k and top_p and watch a real softmax distribution reshape live, with every stage of the truncation pipeline shown and the edge cases explained."
-  },
-  {
-    "s": "single-file-shell-portfolio",
-    "t": "tool",
-    "d": "A single-file personal portfolio styled as an interactive terminal. Visitors type commands (help, about, projects, contact) and get formatted output."
-  },
-  {
-    "s": "browser-line-diff",
-    "t": "tool",
-    "d": "Compare two blocks of text and see a line-level diff in your browser. No server, no tracking, no third-party scripts."
-  },
-  {
-    "s": "passphrase-text-encrypt",
-    "t": "tool",
-    "d": "Encrypt and decrypt text in your browser with a passphrase using the Web Crypto API. The output is a portable base64 blob. Nothing leaves your browser."
   },
   {
     "s": "threat-modeling-worksheets",
@@ -1800,24 +1800,19 @@
     "d": "A plain-language reference on handling time correctly in software: the difference between UTC and local time, what offsets and time zones actually are, why daylight saving time breaks naive assumptions, and how to represent timestamps unambiguousl..."
   },
   {
-    "s": "multi-zone-meeting-picker",
-    "t": "tool",
-    "d": "A single-file world clock and meeting planner. Track the current time across any set of zones, then pick a moment to see it everywhere at once and find the working-hours overlap for a call."
-  },
-  {
     "s": "tip-split-round-up",
     "t": "tool",
     "d": "Set a tip, split the check, or round each share up to a clean total."
   },
   {
+    "s": "title-to-url-slug",
+    "t": "tool",
+    "d": "A single-file browser tool that turns a title or phrase into a clean URL slug: lowercase, hyphen-separated, punctuation removed, accents optionally stripped, with optional stop-word removal and a length cap."
+  },
+  {
     "s": "titles-and-meta-descriptions-reference",
     "t": "ref",
     "d": "Five chapters on writing the search snippet: how the title tag and meta description differ, writing each one, fitting them before truncation, and the common mistakes that waste the slot."
-  },
-  {
-    "s": "custom-rate-token-cost",
-    "t": "tool",
-    "d": "Estimates the token count of a prompt and the API cost of running it at any provider's rates, with no API key and no calls."
   },
   {
     "s": "token-boundary-viewer",
@@ -1828,6 +1823,11 @@
     "s": "tool-ergonomics-sandbox",
     "t": "tool",
     "d": "Lint your LLM tool definitions for model-tripping ambiguity, then play the model yourself: build tool calls by hand against live schema validation and export the transcript as an eval case."
+  },
+  {
+    "s": "true-hourly-rate-after-costs",
+    "t": "tool",
+    "d": "Single-file browser tool that divides income after expenses by every hour worked, billable and not, and reports your effective rate, the nominal rate, total hours and the per-hour gap between them."
   },
   {
     "s": "unicode-and-normalization-reference",
@@ -1845,9 +1845,9 @@
     "d": "A plain-language reference on unit economics: the profit and cost of a single unit of a business, whether that unit is one customer, one order, or one subscription."
   },
   {
-    "s": "epoch-seconds-ms-converter",
+    "s": "url-list-to-sitemap",
     "t": "tool",
-    "d": "A single-file browser tool that converts a unix timestamp to UTC, local, and ISO 8601 time and back, detecting seconds versus milliseconds automatically and showing a relative time readout."
+    "d": "Turns a list of page URLs into a valid sitemap.xml, with lastmod, changefreq, and priority on every entry."
   },
   {
     "s": "url-parser-and-query-editor",
@@ -1878,6 +1878,11 @@
     "s": "valuation-multiples-basics-reference",
     "t": "ref",
     "d": "A plain-language reference on valuation multiples: shorthand ratios that compare a company's price to a measure of its business, used to gauge whether a stock looks cheap or expensive relative to peers."
+  },
+  {
+    "s": "version-control-command-by-task",
+    "t": "tool",
+    "d": "From 'I want to...' to the exact git command. A task-first git helper for people who know what they want but not the incantation. Search for the goal in plain words ('undo last commit', 'delete branch', 'force push'), pick the task, and get the co..."
   },
   {
     "s": "version-range-translator",
@@ -1925,6 +1930,11 @@
     "d": "Quick heuristic WCAG checks for any web page. Single HTML file plus a bookmarklet you can drag to your bookmarks bar to audit any site you visit."
   },
   {
+    "s": "wcag-contrast-ratio-check",
+    "t": "tool",
+    "d": "A single-file browser tool that takes a text color and a background color and reports the contrast ratio between them, checked against the WCAG 2.1 thresholds for normal and large text at AA and AAA, with a live preview of the two colors together."
+  },
+  {
     "s": "webassembly-basics-reference",
     "t": "ref",
     "d": "A plain-language reference on WebAssembly, or wasm. It covers what wasm is, how it runs in the browser and outside it through WASI, the boundary between wasm and JavaScript, when wasm helps versus when plain JavaScript is the better choice, which ..."
@@ -1933,16 +1943,6 @@
     "s": "webhook-basics-reference",
     "t": "ref",
     "d": "Five chapters of plain-language reference on webhooks for someone wiring services together, covering endpoints and fast responses, signature verification, retries and duplicates, and common mistakes."
-  },
-  {
-    "s": "service-worker-webhook-inspector",
-    "t": "tool",
-    "d": "Local webhook inspector. Registers a Service Worker that intercepts requests to a configured path on the same origin and displays them in real time."
-  },
-  {
-    "s": "multi-provider-webhook-verifier",
-    "t": "tool",
-    "d": "Verify webhook signatures from Stripe, GitHub, Slack, Twilio, and any HMAC-based service. Runs entirely in your browser."
   },
   {
     "s": "websockets-basics-reference",
