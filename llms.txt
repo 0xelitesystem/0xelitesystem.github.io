@@ -1,8 +1,8 @@
 # 0xelitesystem
 
-> 403 open-source repos by one operator: 237 zero-dependency single-file browser tools with live demos, and 166 plain-language references on security, AI/LLM practice, SEO, indie operations, and market literacy.
+> 403 open-source repos by one operator: 237 zero-dependency browser tools with live demos, and 166 references, templates and command-line tools on security, AI/LLM practice, SEO, indie operations, and market literacy.
 
-Every tool is one HTML file that runs entirely in the browser: no frameworks, no CDN, no analytics, no build step, MIT licensed. Every tool has a live demo at https://0xelitesystem.github.io/<repo-name>/. The references lead with direct answers and are written to be cited. The operator hub is https://elitesystem.ai.
+Nearly every tool is one HTML file that runs in the browser: no frameworks, no CDN, no analytics, no build step, MIT licensed. Every tool has a live demo at https://0xelitesystem.github.io/<repo-name>/. The references lead with direct answers and are written to be cited. The operator hub is https://elitesystem.ai.
 
 ## Start here
 
