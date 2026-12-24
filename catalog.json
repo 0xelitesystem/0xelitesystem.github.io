@@ -555,6 +555,11 @@
     "d": "Paste a column of naive local timestamps and an IANA time zone to find every row that falls in a DST gap (never existed) or fold (happened twice), with its UTC value under the Temporal, Python and PostgreSQL rules, before you migrate the data."
   },
   {
+    "s": "duration-string-unit-differential",
+    "t": "tool",
+    "d": "Type a duration such as `120`, `5m` or `1M` and see how long ten named settings in jsonwebtoken, nginx, PostgreSQL, systemd, HAProxy, Docker, Prometheus, GNU timeout, Spring Boot and Elasticsearch each wait, and which ones refuse it."
+  },
+  {
     "s": "eeat-signals-reference",
     "t": "ref",
     "d": "A plain-language reference on E-E-A-T: experience, expertise, authoritativeness, and trustworthiness, the qualities search and AI systems use to judge whether content deserves to rank and be cited."
@@ -1663,6 +1668,11 @@
     "s": "single-file-shell-portfolio",
     "t": "tool",
     "d": "A single-file personal portfolio styled as an interactive terminal. Visitors type commands (help, about, projects, contact) and get formatted output."
+  },
+  {
+    "s": "size-suffix-parser-differential",
+    "t": "tool",
+    "d": "Type a size such as `512m` and see how many bytes Docker, Kubernetes, Redis, PostgreSQL, systemd, the JVM, PHP, nginx, HAProxy and Flink each read it as, and which ones refuse it."
   },
   {
     "s": "skill-file-linter",
