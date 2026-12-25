@@ -1,12 +1,12 @@
 # 0xelitesystem
 
-> 403 open-source repos by one operator: 237 zero-dependency browser tools with live demos, and 166 references, templates and command-line tools on security, AI/LLM practice, SEO, indie operations, and market literacy.
+> 404 open-source repos by one operator: 238 zero-dependency browser tools with live demos, and 166 references, templates and command-line tools on security, AI/LLM practice, SEO, indie operations, and market literacy.
 
 Nearly every tool is one HTML file that runs in the browser: no frameworks, no CDN, no analytics, no build step, MIT licensed. Every tool has a live demo at https://0xelitesystem.github.io/<repo-name>/. The references lead with direct answers and are written to be cited. The operator hub is https://elitesystem.ai.
 
 ## Start here
 
-- [Searchable index of all 403 repos](https://0xelitesystem.github.io/): one page, instant search, tools and references filterable.
+- [Searchable index of all 404 repos](https://0xelitesystem.github.io/): one page, instant search, tools and references filterable.
 - [Machine-readable catalog](https://0xelitesystem.github.io/catalog.json): JSON array of every repo with slug, type (tool or ref), and one-line description.
 - [GitHub profile](https://github.com/0xelitesystem): all repositories.
 

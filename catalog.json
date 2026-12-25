@@ -1160,6 +1160,11 @@
     "d": "A directory of public MCP (Model Context Protocol) servers, open to contributions. Find one to use, or list yours."
   },
   {
+    "s": "mcp-result-visibility-checker",
+    "t": "tool",
+    "d": "Paste an MCP `tools/call` result and see what a client forwards to the model under four rules for `content` and `structuredContent`, and which values each rule loses."
+  },
+  {
     "s": "mcp-server-config-builder",
     "t": "tool",
     "d": "Build and validate MCP (Model Context Protocol) server configuration JSON in your browser. MCP is an open protocol for connecting tools and data sources to LLM clients; clients read a JSON config listing the servers to connect to. Getting that JSO..."
